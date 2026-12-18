@@ -44,3 +44,16 @@ Controls & Shortcuts
 • Select All Copies (Keep 1st): (Duplicate Finder) Automatically highlights all duplicate copies across every group while leaving the first copy untouched.
 • Delete key (or Delete Permanently button): Permanently deletes selected files after a confirmation prompt.
 • Esc: Closes the results window.
+
+Screenshots:
+
+Right Click Action:
+<img width="241" height="200" alt="Screenshot" src="https://github.com/user-attachments/assets/081a1897-5b84-46a8-880d-055dbc280c44" />
+
+Find Duplicate Files:
+<img width="980" height="572" alt="Screenshot" src="https://github.com/user-attachments/assets/efbe7d54-8dd8-4969-8bec-c68f640941ad" />
+
+Find Large Files:
+<img width="900" height="532" alt="Screenshot" src="https://github.com/user-attachments/assets/25cd9cdc-7454-4b7b-bc56-f211a4f60272" />
+
+
