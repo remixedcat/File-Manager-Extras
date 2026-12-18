@@ -48,6 +48,7 @@ Controls & Shortcuts
 Screenshots:
 
 Right Click Action:
+
 <img width="241" height="200" alt="Screenshot" src="https://github.com/user-attachments/assets/081a1897-5b84-46a8-880d-055dbc280c44" />
 
 Find Duplicate Files:
