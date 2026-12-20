@@ -25,10 +25,10 @@ The script automatically detects which file managers you have installed, sets up
 
 Option 2: Install via GUI (No Terminal Needed)
 
-1. Open your file manager and go to the folder where you downloaded install-linux-file-tools.sh.
-2. Right-click install-linux-file-tools.sh and open Properties.
+1. Open your file manager and go to the folder where you downloaded install_nemo_file_tools_bundle-v2.sh.
+2. Right-click install_nemo_file_tools_bundle-v2.sh and open Properties.
 3. Go to the Permissions tab and enable Allow executing file as program (or Is executable), then close Properties.
-4. Double-click install-linux-file-tools.sh and select Run or Run in Terminal.
+4. Double-click install_nemo_file_tools_bundle-v2.sh and select Run or Run in Terminal.
 	• Note for GNOME/Nautilus users: Modern Nautilus versions don't run .sh scripts directly on double-click—right-click the file and choose Run as a Program, or use Option 1.
 
 Where to Find the Options After Installing
