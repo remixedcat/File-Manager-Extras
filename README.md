@@ -20,7 +20,7 @@ Option 1: Install via Terminal (Fastest)
 
 1. Open your terminal in the folder where you saved install-linux-file-tools.sh (for example, cd ~/Downloads).
 2. Run the installer:bash
-bash install-linux-file-tools.sh
+bash install_nemo_file_tools_bundle-v2.sh
 The script automatically detects which file managers you have installed, sets up the right-click integrations, and restarts Nemo/Caja/Nautilus if running.
 
 Option 2: Install via GUI (No Terminal Needed)
